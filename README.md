@@ -166,6 +166,10 @@ See the [open issues][issues-url] for proposed features and known issues.
 <!-- CONTRIBUTING -->
 ## Contributing
 
+This project is intended for development by students with the University of Dayton student chapter of the Association for Computing Machinery. Outside contributors are welcome to create their own fork of the tool, but this repository shall not accept changes from non-member contributors.
+
+AI tools are welcome as an *assistant* for human developers. See the [contributing guide](contributing.md) for tips on learning with AI and submitting a change.
+
 To suggest a feature or report a bug, [open an issue][issues-url]. To contribute code, fork the project, create a feature branch, and open a pull request describing your changes and how you tested them.
 
 Use synthetic transcripts for tests and examples. Keep real student records out of commits, screenshots, issues, and pull requests.
