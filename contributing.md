@@ -13,3 +13,17 @@ Before you submit a change, see if you can explain in your own words what it doe
 ## Protect student privacy
 
 Use made-up student records and synthetic transcripts for development and testing. Keep real transcripts, student identifiers, and credentials out of AI prompts, file uploads, commits, screenshots, issues, and pull requests.
+
+## Git Branching Strategy
+
+Use GitHub flow with short-lived feature branches off of `main` for isolated development before being subjected to a pull request review by at least one other developer prior to being accepted and merged into `main`. Use merge commits, not rebasing to bring feature branches into `main`.
+
+Adhere to the following branch naming convention:
+
+`<prefix>/<id>-<name>`
+
+Where the following:
+
+- `<prefix>` is `docs`, `bug`, `feature`, or `task`.
+- `<id>` is the card ID number, when available, for the work implemented by the branch. If no card is available, omit the `<id>-` and just use `<prefix>/<name>`.
+- `<name>` is the text description of the branch. Try to keep branch names short (3-6 words ideally) but descriptive and unique.
