@@ -1,4 +1,4 @@
-package com.ethanlally.overlap;
+package io.github.acmudayton.overlap;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
